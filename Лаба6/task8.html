@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задача 8</title>
+  <style>
+    body {
+      font-family: sans-serif;
+      padding: 20px;
+    }
+    button {
+      margin-top: 10px;
+      padding: 8px 15px;
+      background-color: #007bff;
+      color: white;
+      border: none;
+      border-radius: 4px;
+      cursor: pointer;
+    }
+    button:hover {
+      background-color: #0056b3;
+    }
+  </style>
+</head>
+<body>
+
+  <h3>Прогресс-бар</h3>
+  <progress id="prog" value="0" max="100"></progress>
+  <span id="percent">0%</span>
+  <br>
+  <button onclick="increaseProgress()">Увеличить значение</button>
+
+  <script>
+    function increaseProgress() {
+      let prog = document.getElementById('prog');
+      let percent = document.getElementById('percent');
+
+      if (prog.value < prog.max) {
+        prog.value += 5;
+
+        if (prog.value == 100) {
+          percent.textContent = '100% — максимальный прогресс';
+        } else {
+          percent.textContent = prog.value + '%';
+        }
+      }
+    }
+  </script>
+
+</body>
+</html>

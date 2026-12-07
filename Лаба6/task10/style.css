@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  height: 100vh;
+  background: linear-gradient(120deg, #e2c5e8 0%, #98c1f5 100%);
+  overflow: hidden;
+  font-family: sans-serif;
+}
+
+.boat {
+  position: absolute;
+  top: 45%;
+  left: 80px;
+  width: 190px;
+  transition: left 2.5s ease-in 0.8s;
+}
+
+.boat.sail {
+  left: 110%;
+}
+
+.sails {
+  position: relative;
+  width: 160px;
+  height: 110px;
+  margin: 0 auto;
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.7s ease-out;
+}
+
+.boat.sail .sails {
+  transform: scaleY(1);
+}
+
+.macht {
+  position: absolute;
+  left: 76px;
+  bottom: 0;
+  width: 6px;
+  height: 110px;
+  background-color: #635bc7;
+}
+
+.sail-left {
+  position: absolute;
+  right: 88px;
+  bottom: 6px;
+  width: 0;
+  height: 0;
+  border-bottom: 95px solid white;
+  border-left: 65px solid transparent;
+}
+
+.sail-right {
+  position: absolute;
+  left: 86px;
+  bottom: 6px;
+  width: 0;
+  height: 0;
+  border-bottom: 85px solid white;
+  border-right: 55px solid transparent;
+}
+
+#shipBtn {
+  width: 190px;
+  height: 65px;
+  background-color: #635bc7;
+  color: white;
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: border-radius 0.6s ease;
+}
+
+.boat.sail #shipBtn {
+  border-radius: 6px 6px 55px 55px;
+}

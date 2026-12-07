@@ -1,0 +1,75 @@
+body {
+  background-image: url(bg.jpg);
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+}
+
+.superman {
+  position: absolute;
+  z-index: 1;
+  top: 329px;
+  left: 490px;
+}
+
+.planet-1 {
+  position: absolute;
+  z-index: 1;
+  top: 27px;
+  left: 180px;
+}
+
+.planet-2 {
+  position: absolute;
+  z-index: 2;
+  top: 70px;
+  left: 50px;
+}
+
+.planet-3 {
+  position: absolute;
+  z-index: 4;
+  top: 150px;
+  left: 140px;
+}
+
+.ufo {
+  position: absolute;
+  z-index: 5;
+  top: 120px;
+  left: 75px;
+  width: 70px;
+  transform: translateX(-50%);
+}
+
+.asteroid {
+  position: absolute;
+  z-index: 5;
+  top: 110px;
+  left: 133px;
+  width: 45px;
+  transform: translateX(-50%);
+}
+
+.spaceship {
+  position: absolute;
+  z-index: 5;
+  top: 110px;
+  left: 191px;
+  width: 45px;
+  transform: translateX(-50%);
+}
+
+button {
+    position: absolute;
+    top: 235px;
+    left: 205px;
+    z-index: 10;
+    padding: 8px 24px;
+    font-size: 16px;
+    color: #5c3a21;
+    background-color: #d6c3a5;
+    border: 2px solid #8a7356;
+    border-radius: 10px;
+    box-shadow: 0 2px 5px black;
+    cursor: pointer;
+}

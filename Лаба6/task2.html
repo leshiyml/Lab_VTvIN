@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задача 2</title>
+</head>
+
+<body>
+  <h2 class="pr">Заголовок с классом pr.</h2>
+  <p class="pr">Абзац с классом zzz.</p>
+  <p class="pr">Абзац с классом zzz.</p>
+  <p>Просто абзац, не поменяется.</p>
+
+  <button onclick="num()">Нажми на меня</button>
+
+  <script>
+    function num() {
+      let elements = document.querySelectorAll('.pr');
+      for (let i = 0; i < elements.length; i++) {
+        elements[i].textContent = i + 1;
+      }
+    }
+  </script>
+</body>
+</html>

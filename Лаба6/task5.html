@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <title>Задача 5</title>
+</head>
+<body>
+  <input type="text" id="sourceInput" oninput="copyText()">
+  <span id="copyofText"></span>
+
+  <script>
+    function copyText() {
+      let input = document.getElementById('sourceInput');
+      let copyofText = document.getElementById('copyofText');
+      
+      copyofText.textContent = input.value;
+    }
+  </script>
+</body>
+</html>

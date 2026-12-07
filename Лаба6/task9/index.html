@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="style.css">
+    <title></title>
+</head>
+
+<body>
+
+    <img class="asteroid" src="asteroid.png">
+    <img class="planet-1" src="planet-1.png">
+    <img class="planet-2" src="planet-2.png">
+    <img class="spaceship" src="spaceship.png">
+    <img class="planet-3" src="planet-3.png">
+    <img class="ufo" src="ufo.png">
+
+    <button onclick="startCarousel()">Полетели</button>
+
+<script>
+    let isRunning = false;
+
+  function startCarousel() {
+    if (isRunning == true) return;
+    isRunning = true;
+
+    let ufo = document.querySelector('.ufo');
+    let asteroid = document.querySelector('.asteroid');
+    let spaceship = document.querySelector('.spaceship');
+
+    ufo.style.width = '70px';
+    asteroid.style.width = '45px';
+    spaceship.style.width = '45px';
+
+    setInterval(function() {
+      let tempSrc = ufo.src;
+      ufo.src = asteroid.src;
+      asteroid.src = spaceship.src;
+      spaceship.src = tempSrc;
+
+      let tempWidth = ufo.style.width;
+      ufo.style.width = asteroid.style.width;
+      asteroid.style.width = spaceship.style.width;
+      spaceship.style.width = tempWidth;
+    }, 1000);
+  }
+</script>
+
+</body>
+
+</html>
